@@ -1,0 +1,18 @@
+{% extends 'analise/base.html' %}
+{% block conteudo %}
+
+<h2>Escolher Tipo de Análise</h2>
+
+<form method="GET" action="/resultado-analise/" class="mt-4">
+
+    <label class="form-label">Tipo de análise:</label>
+    <select name="tipo_analise" class="form-control" required>
+        <option value="tratamento">Eficácia por Tratamento</option>
+        <option value="sexo">Comparação por Sexo</option>
+        <option value="adesao_glicose">Correlação Adesão x Glicose</option>
+    </select>
+
+    <button class="btn btn-success mt-3">Gerar Análise</button>
+</form>
+
+{% endblock %}

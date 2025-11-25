@@ -1,0 +1,29 @@
+{% extends 'analise/base.html' %}
+{% block conteudo %}
+
+<h2>Dataset de Pacientes</h2>
+<table class="table table-striped mt-3">
+    <tr>
+        <th>ID</th><th>Idade</th><th>Sexo</th>
+        <th>Doença</th><th>Tratamento</th>
+        <th>Adesão</th><th>Glicose</th>
+        <th>Pressão</th><th>Efeitos</th><th>Melhora</th>
+    </tr>
+
+    {% for p in pacientes %}
+    <tr>
+        <td>{{ p.id_paciente }}</td>
+        <td>{{ p.idade }}</td>
+        <td>{{ p.sexo }}</td>
+        <td>{{ p.doenca }}</td>
+        <td>{{ p.tipo_tratamento }}</td>
+        <td>{{ p.adesao_tratamento }}</td>
+        <td>{{ p.nivel_glicose }}</td>
+        <td>{{ p.pressao_arterial }}</td>
+        <td>{{ p.efeitos_colaterais }}</td>
+        <td>{{ p.melhoria_clinica }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

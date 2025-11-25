@@ -1,0 +1,26 @@
+{% extends 'analise/base.html' %}
+{% block conteudo %}
+
+<h2>{{ titulo }}</h2>
+
+<canvas id="grafico" width="400" height="200"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+var ctx = document.getElementById('grafico').getContext('2d');
+
+new Chart(ctx, {
+    type: 'bar',
+    data: {
+        labels: {{ labels|safe }},
+        datasets: [{
+            label: '{{ titulo }}',
+            data: {{ values|safe }},
+            borderWidth: 1
+        }]
+    }
+});
+</script>
+
+{% endblock %}

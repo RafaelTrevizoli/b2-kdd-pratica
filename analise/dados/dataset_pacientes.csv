@@ -1,0 +1,31 @@
+ID_Paciente,Idade,Sexo,Doenca,Tipo_Tratamento,Adesao_Tratamento,Nivel_Glicose,Pressao_Arterial,Efeitos_Colaterais,Melhora_Clinica
+P001,79,M,Hipertensão,Dieta,62,98,136,Não,2
+P002,60,F,Doença Cardíaca,Terapia Combinada,94,137,121,Sim,1
+P003,74,M,Doença Cardíaca,Terapia Combinada,67,123,123,Não,2
+P004,50,F,Hipertensão,Metformina,83,176,143,Sim,1
+P005,65,M,Hipertensão,Insulina,60,164,129,Não,0
+P006,33,F,Doença Cardíaca,Metformina,72,90,122,Sim,1
+P007,31,M,Diabetes Tipo 2,Insulina,95,142,113,Sim,2
+P008,68,F,Hipertensão,Insulina,51,101,126,Sim,2
+P009,53,F,Doença Cardíaca,Insulina,82,101,133,Sim,2
+P010,73,F,Doença Cardíaca,Metformina,74,90,126,Não,1
+P011,55,F,Diabetes Tipo 2,Metformina,74,156,120,Não,0
+P012,33,M,Diabetes Tipo 2,Insulina,50,101,158,Sim,2
+P013,38,F,Doença Cardíaca,Metformina,58,115,114,Sim,0
+P014,66,F,Hipertensão,Dieta,80,102,149,Não,1
+P015,61,M,Doença Cardíaca,Dieta,75,132,120,Sim,2
+P016,38,F,Diabetes Tipo 2,Dieta,89,169,133,Não,1
+P017,51,F,Doença Cardíaca,Dieta,92,176,136,Sim,2
+P018,72,M,Doença Cardíaca,Dieta,60,143,116,Não,1
+P019,30,M,Diabetes Tipo 2,Dieta,62,106,122,Não,0
+P020,70,M,Diabetes Tipo 2,Terapia Combinada,51,133,115,Não,0
+P021,66,F,Doença Cardíaca,Dieta,98,122,120,Não,0
+P022,38,F,Hipertensão,Metformina,88,116,117,Sim,1
+P023,66,F,Doença Cardíaca,Metformina,72,153,123,Não,2
+P024,59,F,Doença Cardíaca,Insulina,88,149,152,Sim,2
+P025,56,M,Hipertensão,Terapia Combinada,72,179,126,Não,0
+P026,64,F,Hipertensão,Dieta,57,129,112,Sim,2
+P027,30,M,Hipertensão,Terapia Combinada,83,125,122,Não,2
+P028,69,F,Doença Cardíaca,Terapia Combinada,91,167,154,Não,2
+P029,48,M,Doença Cardíaca,Metformina,75,157,120,Não,2
+P030,38,F,Diabetes Tipo 2,Dieta,76,90,129,Sim,2
