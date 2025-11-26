@@ -1,18 +1,32 @@
 <!DOCTYPE html>
 <html>
 <head>
+    {% load static %}
     <title>KDD – Análise de Dados</title>
+
+    <!-- Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="{% static 'analise/styles.css' %}">
+
+    <!-- Fonte Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
 </head>
-<body class="p-4">
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4">
-    <a class="navbar-brand px-3" href="/">KDD – Doenças Crônicas</a>
-</nav>
+<body class="layout">
 
-<div class="container">
-    {% block conteudo %}{% endblock %}
-</div>
+    <!-- HEADER -->
+    {% include 'analise/componentes/header.html' %}
+
+    <main class="content">
+        <div class="container">
+            {% block conteudo %}{% endblock %}
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    {% include 'analise/componentes/footer.html' %}
 
 </body>
 </html>
