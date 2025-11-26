@@ -6,10 +6,36 @@
 <form method="GET" action="/resultado-analise/" class="mt-4">
 
     <label class="form-label">Tipo de análise:</label>
-    <select name="tipo_analise" class="form-control" required>
+    <select name="tipo_analise" class="form-control mb-3" required>
         <option value="tratamento">Eficácia por Tratamento</option>
         <option value="sexo">Comparação por Sexo</option>
         <option value="adesao_glicose">Correlação Adesão x Glicose</option>
+    </select>
+
+    <h4 class="mt-4">Filtros opcionais</h4>
+
+    <label class="form-label">Sexo:</label>
+    <select name="filtro_sexo" class="form-control mb-3">
+        <option value="">Todos</option>
+        <option value="M">Masculino</option>
+        <option value="F">Feminino</option>
+    </select>
+
+    <label class="form-label">Doença:</label>
+    <select name="filtro_doenca" class="form-control mb-3">
+        <option value="">Todas</option>
+        <option value="Diabetes Tipo 2">Diabetes Tipo 2</option>
+        <option value="Hipertensão">Hipertensão</option>
+        <option value="Doença Cardíaca">Doença Cardíaca</option>
+    </select>
+
+    <label class="form-label">Tratamento:</label>
+    <select name="filtro_tratamento" class="form-control mb-3">
+        <option value="">Todos</option>
+        <option value="Insulina">Insulina</option>
+        <option value="Metformina">Metformina</option>
+        <option value="Dieta">Dieta</option>
+        <option value="Terapia Combinada">Terapia Combinada</option>
     </select>
 
     <button class="btn btn-success mt-3">Gerar Análise</button>

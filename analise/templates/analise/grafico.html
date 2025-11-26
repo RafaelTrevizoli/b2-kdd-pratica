@@ -23,4 +23,28 @@ new Chart(ctx, {
 });
 </script>
 
+<hr class="my-4">
+
+<h3>📊 Tabela de Resultados</h3>
+
+<table class="table table-bordered mt-3">
+    <thead>
+        <tr>
+            {% for coluna in tabela.0.keys %}
+                <th>{{ coluna }}</th>
+            {% endfor %}
+        </tr>
+    </thead>
+
+    <tbody>
+        {% for linha in tabela %}
+            <tr>
+                {% for coluna, valor in linha.items %}
+                    <td>{{ valor }}</td>
+                {% endfor %}
+            </tr>
+        {% endfor %}
+    </tbody>
+</table>
+
 {% endblock %}
